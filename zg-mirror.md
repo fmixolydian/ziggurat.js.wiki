@@ -10,12 +10,12 @@ class zg.mirror {
 }
 ```
 
-Container class for simple state management - upon setting (and initializing), the value of property `v` is synced across every `<zg-bind>` element whose ID equals the mirror's name.
+Container class for simple state management - upon setting (and initializing), the value of property `v` is synced across every `<zg-bind>` element whose `name` attribute equals the mirror's name.
 
 ## Example
 
 ```html
-<p><zg-bind id=counter /></p>
+<p><zg-bind name=counter /></p>
 <button onclick="count.v--">-</button>
 <button onclick="count.v++">+</button>
 ```
