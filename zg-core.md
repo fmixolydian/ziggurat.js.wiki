@@ -21,7 +21,7 @@ Shorthand for `document.querySelector` and `document.querySelectorAll`.
 ### `zg.deepfind`
 
 ```ts
-function zg.deepfind(data, path: string);
+function zg.deepfind(data: object, path: string);
 ```
 
 **Extracts** the period-separated value at `path` in `data`.
