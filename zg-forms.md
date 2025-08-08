@@ -5,6 +5,16 @@ When imported, replaces all `zg-submit` attributes of forms with a `onsubmit` me
 > [!NOTE]  
 > The default behaviour of the form is cancelled.
 
+## Methods
+
+### `zg.formdata`
+
+```ts
+function zg.formdata(element: HTMLFormElement);
+```
+
+Returns an object with a getter and setter for every input in the `element` form.
+
 ## Example
 
 ```html
@@ -21,13 +31,3 @@ function add(data) {
     data.result = data.a + data.b
 }
 ```
-
-## Methods
-
-### `zg.formdata`
-
-```ts
-function zg.formdata(element: HTMLFormElement);
-```
-
-Returns an object with a getter and setter for every input in the `element` form.
