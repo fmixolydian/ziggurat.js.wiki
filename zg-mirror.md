@@ -21,5 +21,5 @@ Container class for simple state management - upon setting (and initializing), t
 ```
 
 ```js
-let count = zg-mirror('counter', 0)
+let count = zg.mirror('counter', 0)
 ```
