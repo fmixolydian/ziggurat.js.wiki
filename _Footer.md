@@ -1,0 +1,1 @@
+**Ziggurat.js**, 🄯 fmixolydian (and other contributors) **2025**, Licensed under **AGPL3+** and **GFDL1.3+**
