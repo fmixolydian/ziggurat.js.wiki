@@ -1,3 +1,5 @@
+Since *0.1.0*
+
 Contains all core Ziggurat functions; required by all other modules.
 
 ## Dependencies
