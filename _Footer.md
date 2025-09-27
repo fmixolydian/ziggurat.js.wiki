@@ -1,1 +1,1 @@
-**Ziggurat.js**, 🄯 fmixolydian **2025**, Licensed under **AGPL3+** and **GFDL1.3+**
+**Ziggurat.js**, 🄯 fmixolydian **2025**, Licensed under **MIT License**.
